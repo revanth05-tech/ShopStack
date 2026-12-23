@@ -1,0 +1,72 @@
+
+.signup-box {
+    width: 90%;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.signup-box h1 {
+    text-align: center;
+    font-size: 32px;
+    margin: 0;
+}
+
+.signup-box p {
+    text-align: center;
+    margin: 0;
+}
+
+.signup-box input {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.signup-box button {
+    padding: 12px;
+    cursor: pointer;
+}
+
+.login-box{
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    margin: 50px auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.login-box h1{
+    text-align: center;
+    font-size: 32px;
+    margin:0;
+}
+
+.login-box p{
+    text-align: center;
+    margin: 0;
+}
+.login-box input{
+    width: 100%;
+    padding:12px;
+    box-sizing: border-box;
+}
+.login-box button{
+    padding: 12px;
+    cursor: pointer;
+}

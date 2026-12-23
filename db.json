@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "username": "revanth",
+      "email": "revanth@gmail.com",
+      "password": "revanth@123",
+      "id": "FgCYnmFv24o"
+    },
+    {
+      "email": "revanth@gmail.com",
+      "password": "revanth@123",
+      "id": "xoPFx8c-ptA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json",
+  
+  "products":[
+    {
+      "id" : "1",
+      "name":"wireless Headphones",
+      "price":1999,
+      "description":"Premium wireless Headphones",
+      "image":"https://www.google.com/imgres?q=product%20images&imgurl=https%3A%2F%2Fhelp.rangeme.com%2Fhc%2Farticle_attachments%2F360006928633%2Fwhat_makes_a_good_product_image.jpg&imgrefurl=https%3A%2F%2Fhelp.rangeme.com%2Fhc%2Fen-us%2Farticles%2F230085948-Why-Product-Images-Are-So-Important-And-How-to-Take-a-Good-One&docid=BdcwBVHC1sGz0M&tbnid=hpCNhmJLPBpURM&vet=12ahUKEwjtmIvGmOmYAxWnkOEIHcneAvkQnPAOegUIiQEQAA..i&w=5523&h=3259&hcb=2&ved=2ahUKEwjtmIvGmOmYAxWnkOEIHcneAvkQnPAOegUIiQEQAA",
+      "category" : "Electronics"
+    },
+    {
+      "id":"2",
+      "name":"smart watch",
+      "price":2499,
+      "description":"Stylish smart watch",
+      "image":"https://dropawall.com/blogs/dropawall/how-to-shoot-killer-product-photography-with-your-iphone",
+      "category":"Electronics"
+    }
+
+  ]
+}
